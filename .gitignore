@@ -1,0 +1,67 @@
+# Local development and dependencies
+node_modules/
+.codex/
+.paseo/
+/gemvise-test-*.md
+/gemvise-test.txt
+/mgwp-test-*.md
+/mgwp-test.txt
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+mcp-secret
+mcp-secret.*
+mcp-url*.txt
+credentials*.json
+client_secret*.json
+ngrok.yml
+ngrok.yaml
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# MGWP state, grants and task reports
+.mcp-trash/
+paseo-gemvise/
+paseo-mgwp/
+web-history/
+*-grants-v*.json
+orchestration-runs.json
+web-models.json
+browser-mode.json
+delegate-session.json
+
+# Local browser profiles and captures
+gemvise-chrome-profile/
+mgwp-chrome-profile/
+chrome-profile/
+User Data/
+DevToolsActivePort
+Cookies
+Login Data
+Local State
+Local Storage/
+Session Storage/
+*.sqlite
+*.sqlite-*
+*.har
+
+# Local builds, archives and diagnostics
+/release/
+/dist/
+/build/
+*.zip
+*.bak
+*.bak-*
+*.tmp
+*.dmp
+*.log
+coverage/
+*.tsbuildinfo

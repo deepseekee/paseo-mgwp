@@ -1,0 +1,8 @@
+{
+  "id": "paseo-mgwp",
+  "name": "MGWP",
+  "description": "MGWP는 Windows용 Paseo에서 Gemini 웹을 통해 프로젝트를 검색하고 파일을 편집하며 승인된 PowerShell 명령을 실행합니다.",
+  "requirements": {
+    "paseo": ">=0.21.1"
+  }
+}
