@@ -4,12 +4,13 @@
   "private": true,
   "type": "module",
   "version": "0.1.0",
+  "license": "MIT",
   "scripts": {
     "typecheck": "tsc --noEmit --module NodeNext --target es2022 --allowJs --skipLibCheck index.server.ts index.client.tsx --jsx react-jsx"
   },
   "files": [
     "paseo-plugin.json", "README.md", "README.en.md", "GUIDE.md", "index.server.ts", "index.client.tsx", "shared/commands.mjs", "server/", "icon.svg",
-    "MGWP-Install.cmd",
+    "MGWP-Install.cmd", "LICENSE",
     "access.mjs", "chrome-control.mjs", "update.mjs", "mcp-setup.mjs",
     "setup-ui.mjs", "setup-wizard.mjs", "setup-chrome.mjs", "setup-deps.mjs", "CLEAN-INSTALL.md"
   ],

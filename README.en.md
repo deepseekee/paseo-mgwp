@@ -2,6 +2,8 @@
 
 [한국어](README.md) · **English**
 
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 MGWP is a Windows plugin for Paseo that connects Gemini Web and MCP so Gemini can read, search, and edit project files, run approved PowerShell commands, and delegate tasks to sub-agents.
 
 [Key Features](#key-features) · [Commands](#commands) · [First-Time Install](#first-time-installation) · [MCP Setup](#preparing-gemini-mcp) · [First Chat Test](#verifying-with-your-first-chat) · [Troubleshooting](#troubleshooting) · [User Guide (KO)](GUIDE.md)
@@ -184,3 +186,9 @@ If a response appears stuck, check the plugin logs in PowerShell. Each request s
 ---
 
 [User Guide (KO)](GUIDE.md) · [Installation Help (KO)](CLEAN-INSTALL.md)
+
+## License
+
+MGWP is distributed under the [MIT License](LICENSE).
+
+Copyright © 2026 deepseekee

@@ -2,6 +2,8 @@
 
 **한국어** · [English](README.en.md)
 
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 MGWP는 Windows용 Paseo에서 Gemini 웹과 MCP를 연결해 프로젝트 파일을 읽고 검색·수정하며, 승인된 명령과 하위 에이전트 호출까지 처리하는 플러그인입니다.
 
 [주요 기능](#주요-기능) · [주요 명령어](#주요-명령어) · [처음 설치](#mgwp-처음-설치하기) · [MCP 설정](#gemini-mcp-사용-전-준비) · [첫 대화 확인](#첫-대화로-확인하기) · [문제 해결](#설치가-막혔을-때) · [사용 설명서](GUIDE.md)
@@ -184,3 +186,9 @@ Paseo가 플러그인을 불러오면 로컬 MCP 서버가 자동으로 시작�
 ---
 
 [사용 설명서](GUIDE.md) · [설치 도움말](CLEAN-INSTALL.md)
+
+## 라이선스
+
+MGWP는 [MIT 라이선스](LICENSE)로 배포됩니다.
+
+Copyright © 2026 deepseekee
